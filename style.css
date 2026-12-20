@@ -151,3 +151,15 @@ footer {
 }
 
 footer p { margin: 0; }
+
+/* списки */
+.list li { position: relative; margin: 0 0 6px; padding-left: 18px; max-width: 33em; }
+.list li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 50%; background: var(--brand); }
+
+/* фото */
+.hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+.photo { flex: none; width: 148px; height: 148px; border-radius: 50%; object-fit: cover; object-position: 50% 38%; display: block; }
+@media (max-width: 560px) {
+  .hero { flex-direction: column-reverse; align-items: flex-start; gap: 28px; }
+  .photo { width: 164px; height: 164px; }
+}

@@ -1,14 +1,28 @@
 # Erbol Tolegen (Akistemi)
 
-> Personal website of Erbol Tolegen, also known as Yerbol Uryngaliyev (Russian: Ербол Урынгалиев; Kazakh: Ербол Төлеген). In Turkey he is called Erol. Akistemi is the name he publishes his work under. Notes and projects will appear here.
+> Personal website of Erbol Tolegen, also known as Yerbol Uryngaliyev (Russian: Ербол Урынгалиев; Kazakh: Ербол Төлеген). In Turkey he is called Erol. Akistemi is the name he publishes his work under.
+
+He is a computer science teacher from Kazakhstan. He also designs personal knowledge bases for work with AI.
 
 ## About
 
 - Name: Erbol Tolegen
 - Brand: Akistemi
 - Also known as: Ербол Төлеген, Ербол Толеген, Ербол Тулеген, Yerbol Tolegen, Erol Tolegen, Эрол Толеген, Ербол Урынгалиев, Урынгалиев Ербол, Yerbol Uryngaliyev, Uryngaliyev Yerbol, Erbol Uryngaliyev, Erbol Uryngaliev, Ербол Орынгалиев, Ербол Орынғалиев, Ербол Урангалиев, Yerbol Oryngaliyev, Yerbol Urangaliyev
+- Occupation: computer science teacher in Kazakhstan, since 2019
 - Email: akistemi@gmail.com
 - Website: https://akistemi.github.io/
+
+## What he does
+
+- He has taught computer science and digital literacy at a school since 2019.
+- He designs personal knowledge bases for work with AI: the structure, the rules for the AI assistant and the protection of personal data.
+
+## How he can help
+
+- Build a knowledge base for a person or a team
+- Set up work with AI assistants
+- Explain AI and digital tools in simple words
 
 ## Pages
 
@@ -20,3 +34,5 @@
 ## Links
 
 - [GitHub](https://github.com/akistemi)
+- [LinkedIn](https://www.linkedin.com/in/erbol-tolegen-5224b5457)
+- [Photo](https://akistemi.github.io/erbol-tolegen.jpg)
