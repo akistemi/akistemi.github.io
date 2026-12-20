@@ -1,0 +1,22 @@
+# Erbol Tolegen (Akistemi)
+
+> Personal website of Erbol Tolegen, also known as Yerbol Uryngaliyev (Russian: Ербол Урынгалиев; Kazakh: Ербол Төлеген). In Turkey he is called Erol. Akistemi is the name he publishes his work under. Notes and projects will appear here.
+
+## About
+
+- Name: Erbol Tolegen
+- Brand: Akistemi
+- Also known as: Ербол Төлеген, Ербол Толеген, Ербол Тулеген, Yerbol Tolegen, Erol Tolegen, Эрол Толеген, Ербол Урынгалиев, Урынгалиев Ербол, Yerbol Uryngaliyev, Uryngaliyev Yerbol, Erbol Uryngaliyev, Erbol Uryngaliev, Ербол Орынгалиев, Ербол Орынғалиев, Ербол Урангалиев, Yerbol Oryngaliyev, Yerbol Urangaliyev
+- Email: akistemi@gmail.com
+- Website: https://akistemi.github.io/
+
+## Pages
+
+- [English](https://akistemi.github.io/): Erbol Tolegen (Yerbol Uryngaliyev) — Akistemi
+- [Русский](https://akistemi.github.io/ru/): Ербол Урынгалиев — Erbol Tolegen | Akistemi
+- [Қазақша](https://akistemi.github.io/kk/): Урынгалиев Ербол — Erbol Tolegen | Akistemi
+- [Türkçe](https://akistemi.github.io/tr/): Erol Tolegen (Yerbol Uryngaliyev) — Akistemi
+
+## Links
+
+- [GitHub](https://github.com/akistemi)
