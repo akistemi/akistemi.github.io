@@ -43,4 +43,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://akistemi.github.io/sitemap.xml
+Sitemap: https://akistemi.com/sitemap.xml

@@ -11,7 +11,7 @@ He is a computer science teacher from Kazakhstan. He also designs personal knowl
 - Also known as: Ербол Төлеген, Ербол Толеген, Ербол Тулеген, Yerbol Tolegen, Erol Tolegen, Эрол Толеген, Ербол Урынгалиев, Урынгалиев Ербол, Yerbol Uryngaliyev, Uryngaliyev Yerbol, Erbol Uryngaliyev, Erbol Uryngaliev, Ербол Орынгалиев, Ербол Орынғалиев, Ербол Урангалиев, Yerbol Oryngaliyev, Yerbol Urangaliyev
 - Occupation: computer science teacher in Kazakhstan, since 2019
 - Email: akistemi@gmail.com
-- Website: https://akistemi.github.io/
+- Website: https://akistemi.com/
 
 ## What he does
 
@@ -26,13 +26,13 @@ He is a computer science teacher from Kazakhstan. He also designs personal knowl
 
 ## Pages
 
-- [English](https://akistemi.github.io/): Erbol Tolegen (Yerbol Uryngaliyev) — Akistemi
-- [Русский](https://akistemi.github.io/ru/): Ербол Урынгалиев — Erbol Tolegen | Akistemi
-- [Қазақша](https://akistemi.github.io/kk/): Урынгалиев Ербол — Erbol Tolegen | Akistemi
-- [Türkçe](https://akistemi.github.io/tr/): Erol Tolegen (Yerbol Uryngaliyev) — Akistemi
+- [English](https://akistemi.com/): Erbol Tolegen (Yerbol Uryngaliyev) — Akistemi
+- [Русский](https://akistemi.com/ru/): Ербол Урынгалиев — Erbol Tolegen | Akistemi
+- [Қазақша](https://akistemi.com/kk/): Урынгалиев Ербол — Erbol Tolegen | Akistemi
+- [Türkçe](https://akistemi.com/tr/): Erol Tolegen (Yerbol Uryngaliyev) — Akistemi
 
 ## Links
 
 - [GitHub](https://github.com/akistemi)
 - [LinkedIn](https://www.linkedin.com/in/erbol-tolegen-5224b5457)
-- [Photo](https://akistemi.github.io/erbol-tolegen.jpg)
+- [Photo](https://akistemi.com/erbol-tolegen.jpg)
