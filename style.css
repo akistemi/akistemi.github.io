@@ -166,3 +166,36 @@ footer p { margin: 0; }
 
 /* надпись в шапке */
 .brand .wordmark { height: 30px; width: auto; }
+
+/* визитка 2026-12-22 */
+:root { --card: #ffffff; --pat: 0.14; }
+@media (prefers-color-scheme: dark) { :root { --card: #1c1b18; --pat: 0.10; } }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: url(pattern.svg) center top / 394px 394px repeat; opacity: var(--pat); }
+header.band { position: relative; width: calc(100% - 24px); max-width: 640px; margin: 14px auto 0; padding: 40px 28px 36px; display: block; overflow: hidden; border-radius: 22px 22px 0 0; background: #00B2D6; }
+header.band::before { content: ""; position: absolute; inset: 0; background: url(pattern-white.svg) center top / 394px 394px repeat; opacity: 0.16; }
+header.band a { position: relative; display: block; max-width: 380px; margin: 0 auto; }
+header.band img { display: block; width: 100%; height: auto; }
+.bar { width: 100%; max-width: 640px; margin: 0 auto; padding: 18px 24px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; }
+.bar .langs { margin: 0; }
+.beta { margin: 0; color: var(--muted); font-size: 15px; }
+.beta span { display: inline-block; margin-right: 6px; padding: 0 9px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.7; vertical-align: 1px; }
+main.card { flex: none; width: calc(100% - 24px); max-width: 640px; margin: 0 auto; padding: 36px 32px 10px; background: var(--card); border: 1px solid var(--line); border-top: 0; border-radius: 0 0 22px 22px; }
+footer { margin-top: auto; }
+.card .lead { margin-top: 32px; }
+.card h2 { margin-top: 28px; }
+.card .contact { margin: 12px 0 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; }
+.card .contact li { margin: 0; }
+.card .contact li:first-child { flex-basis: 100%; margin-bottom: 4px; }
+.card .contact li:nth-child(2), .card .contact li.wide { flex-basis: 100%; }
+.aside { color: var(--muted); font-size: 16px; }
+.write { display: inline-block; padding: 9px 20px; border-radius: 999px; background: var(--accent); color: var(--card); font-weight: 600; text-decoration: none; }
+details { border-top: 1px solid var(--line); }
+summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+.card summary h2 { margin: 0; }
+summary::after { content: "+"; color: var(--muted); font-size: 24px; line-height: 1; }
+details[open] summary::after { content: "\2212"; }
+details > :last-child { margin-bottom: 22px; }
+details h3 { margin: 16px 0 6px; font-size: 16px; font-weight: 600; }
+details summary + h3 { margin-top: 0; }
+@media (max-width: 560px) { main.card { padding: 28px 20px 6px; } .bar { padding: 14px 16px 0; } header.band { padding: 30px 22px 26px; } }
