@@ -19,10 +19,10 @@ img { display: block; }
 
 /* всадник и надпись, языки */
 .top { padding: 22px 0 0; }
-.brand { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.brand { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
 .brand .rider { width: auto; height: 54px; }
 .brand .word { width: auto; height: 17px; }
-.cap { max-width: 330px; margin: 10px auto 16px; color: var(--muted); font-size: 13px; line-height: 1.4; text-align: center; }
+.cap { max-width: 330px; margin: -6px auto 16px; color: var(--muted); font-size: 13px; line-height: 1.4; text-align: center; }
 .langs { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; font-size: 14px; }
 .langs a { color: var(--muted); }
 .langs [aria-current] { color: var(--text); font-weight: 600; }
