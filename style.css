@@ -64,6 +64,19 @@ h3 { margin: 14px 0 6px; color: var(--muted); font-size: 14px; font-weight: 600;
 .spellings { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
 .spellings li { padding: 3px 10px; border-radius: 8px; background: var(--soft); font-size: 14px; }
 
+/* маленькая кнопка «Подробно» на визитке и «← Визитка» на странице «Подробно» */
+.more { margin: 34px 0 0; text-align: center; }
+.more a { display: inline-block; padding: 6px 18px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 14px; }
+.more a:hover { text-decoration: none; border-color: var(--muted); color: var(--text); }
+.hero .more { margin-top: 21px; }
+
+/* страница «Подробно» */
+.about { margin-top: 34px; border-bottom: 1px solid var(--line); }
+.about section { border-top: 1px solid var(--line); padding: 21px 0; }
+.about h2 { margin: 0 0 8px; font-size: 17px; font-weight: 600; }
+.about p { margin: 0 0 10px; }
+.about section > :last-child { margin-bottom: 0; }
+
 footer { margin-top: 26px; color: var(--muted); font-size: 13px; text-align: center; }
 footer p { margin: 0; }
 

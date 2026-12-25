@@ -30,6 +30,10 @@ He is a computer science teacher from Kazakhstan. He also designs personal knowl
 - [Русский](https://akistemi.com/ru/): Ербол Урынгалиев — Erbol Tolegen | Akistemi
 - [Қазақша](https://akistemi.com/kk/): Урынгалиев Ербол — Erbol Tolegen | Akistemi
 - [Türkçe](https://akistemi.com/tr/): Erol Tolegen (Yerbol Uryngaliyev) — Akistemi
+- [English, details](https://akistemi.com/about/): About Erbol Tolegen (Yerbol Uryngaliyev) — Akistemi
+- [Русский, details](https://akistemi.com/ru/about/): Подробно: Ербол Урынгалиев — Erbol Tolegen | Akistemi
+- [Қазақша, details](https://akistemi.com/kk/about/): Толығырақ: Урынгалиев Ербол — Erbol Tolegen | Akistemi
+- [Türkçe, details](https://akistemi.com/tr/about/): Ayrıntılar: Erol Tolegen (Yerbol Uryngaliyev) — Akistemi
 
 ## Links
 
