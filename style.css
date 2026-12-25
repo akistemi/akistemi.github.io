@@ -199,3 +199,6 @@ details > :last-child { margin-bottom: 22px; }
 details h3 { margin: 16px 0 6px; font-size: 16px; font-weight: 600; }
 details summary + h3 { margin-top: 0; }
 @media (max-width: 560px) { main.card { padding: 28px 20px 6px; } .bar { padding: 14px 16px 0; } header.band { padding: 30px 22px 26px; } }
+
+/* без пометки «бета» 2026-12-25 */
+.bar .langs { margin-left: auto; }

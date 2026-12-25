@@ -12,7 +12,6 @@ He is a computer science teacher from Kazakhstan. He also designs personal knowl
 - Occupation: computer science teacher in Kazakhstan, since 2019
 - Email: akistemi@gmail.com
 - Website: https://akistemi.com/
-- Site status: beta (still being built; design and texts may change)
 
 ## What he does
 
