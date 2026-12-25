@@ -20,11 +20,13 @@
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <meta name="msvalidate.01" content="1AA6103199AC04E8B01F2F6F69A7C7B5">
   <meta name="author" content="Erbol Tolegen">
-  <meta name="theme-color" content="#00B2D6">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="../favicon.ico" sizes="48x48">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../style.css?v=c5af4c4c">
+  <link rel="stylesheet" href="../style.css?v=6a4219b2">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -52,6 +54,7 @@
         "Ербол Орынгалиев",
         "Ербол Орынғалиев",
         "Ербол Урангалиев",
+        "Ербол Урунгалиев",
         "Yerbol Oryngaliyev",
         "Yerbol Urangaliyev",
         "Erol",
@@ -120,52 +123,67 @@
   </script>
 </head>
 <body>
-  <div class="bar">
-    <nav class="langs" aria-label="Languages"><a href="../" hreflang="en" lang="en">English</a> · <span aria-current="page">Русский</span> · <a href="../kk/" hreflang="kk" lang="kk">Қазақша</a> · <a href="../tr/" hreflang="tr" lang="tr">Türkçe</a></nav>
-  </div>
-  <header class="band">
-    <a href="../"><img src="../lockup.svg" width="440" height="186" style="max-width:100%;height:auto" alt="Akistemi — Istemi Khagan, 6th-century Turkic ruler"></a>
+  <div class="wrap">
+  <header class="top">
+    <a class="brand" href="../">
+      <picture><source srcset="../rider-dark.svg" media="(prefers-color-scheme: dark)"><img class="rider" src="../rider.svg" width="57" height="54" alt="Akistemi — Istemi Khagan, 6th-century Turkic ruler"></picture>
+      <picture><source srcset="../wordmark-dark.svg" media="(prefers-color-scheme: dark)"><img class="word" src="../wordmark.svg" width="86" height="17" alt="AK ISTEMI"></picture>
+    </a>
+    <p class="cap">«Ак» — «белый», Истеми — правитель западных тюрков VI века.</p>
+    <nav class="langs" aria-label="Languages">
+      <a href="../" hreflang="en" lang="en">English</a>
+      <span aria-current="page">Русский</span>
+      <a href="../kk/" hreflang="kk" lang="kk">Қазақша</a>
+      <a href="../tr/" hreflang="tr" lang="tr">Türkçe</a>
+    </nav>
   </header>
-  <main class="card">
-    <div class="hero">
-      <div>
-        <h1>Erbol Tolegen</h1>
-        <p class="names">Ербол Урынгалиев · Ербол Толеген · Yerbol Uryngaliyev</p>
-      </div>
-      <img class="photo" src="../erbol-tolegen.jpg" width="148" height="185" alt="Ербол Урынгалиев (Erbol Tolegen)">
+  <main>
+    <section class="hero">
+      <img class="photo" src="../erbol-tolegen.jpg" width="124" height="124" alt="Ербол Урынгалиев (Erbol Tolegen)">
+      <h1>Erbol Tolegen</h1>
+      <p class="names">Ербол Толеген</p>
+    </section>
+
+    <section class="contact" aria-label="Связь">
+    <div class="actions">
+      <a class="btn primary" href="mailto:akistemi@gmail.com?subject=%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20Akistemi">Написать мне</a>
+      <a class="btn" href="https://www.linkedin.com/in/erbol-tolegen-5224b5457" rel="me">LinkedIn</a>
     </div>
-    <p class="lead">Это моя визитка в интернете.</p>
+    <div class="meta">
+      <p>Почта: <a href="mailto:akistemi@gmail.com">akistemi@gmail.com</a></p>
+      <p>Instagram: <a href="https://www.instagram.com/akistemi/" rel="me">@akistemi</a> <span class="aside">— пока не веду</span></p>
+    </div>
+    </section>
 
-    <h2>Связь</h2>
-    <ul class="contact">
-      <li><a class="write" href="mailto:akistemi@gmail.com?subject=%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20Akistemi">Написать мне</a></li>
-      <li>Почта: <a href="mailto:akistemi@gmail.com">akistemi@gmail.com</a></li>
-      <li><a href="https://www.linkedin.com/in/erbol-tolegen-5224b5457" rel="me">LinkedIn</a></li>
-      <li class="wide">@akistemi: <a href="https://www.instagram.com/akistemi/" rel="me">Instagram</a> <span class="aside">— пока не веду</span></li>
-    </ul>
-
+    <div class="sections">
     <details>
       <summary><h2>Обо мне</h2></summary>
+      <div class="body">
       <h3>Чем я занимаюсь</h3>
       <p>Преподаю информатику и цифровую грамотность в школе с 2019 года.</p>
       <p>Проектирую персональные базы знаний для работы с ИИ: структуру, правила для ИИ-помощника и защиту личных данных.</p>
       <h3>Чем я могу помочь</h3>
       <ul class="list"><li>Выстроить базу знаний для человека или команды</li><li>Наладить работу с ИИ-помощниками</li><li>Объяснить ИИ и цифровые инструменты простыми словами</li></ul>
+      </div>
     </details>
 
     <details>
       <summary><h2>Как ещё пишут моё имя</h2></summary>
-      <ul class="spellings"><li>Erbol Tolegen</li><li>Erbol Tölegen</li><li>Erbol Tölegenūly</li><li>Erbol Tölegenūlı</li><li>Ербол Төлеген</li><li>Ербол Толеген</li><li>Ербол Тулеген</li><li>Yerbol Tolegen</li><li>Erol Tolegen</li><li>Эрол Толеген</li><li>Ербол Урынгалиев</li><li>Урынгалиев Ербол</li><li>Yerbol Uryngaliyev</li><li>Uryngaliyev Yerbol</li><li>Erbol Uryngaliyev</li><li>Erbol Uryngaliev</li><li>Ербол Орынгалиев</li><li>Ербол Орынғалиев</li><li>Ербол Урангалиев</li><li>Yerbol Oryngaliyev</li><li>Yerbol Urangaliyev</li></ul>
+      <div class="body"><ul class="spellings"><li>Erbol Tolegen</li><li>Erbol Tölegen</li><li>Erbol Tölegenūly</li><li>Erbol Tölegenūlı</li><li>Ербол Төлеген</li><li>Ербол Толеген</li><li>Ербол Тулеген</li><li>Yerbol Tolegen</li><li>Erol Tolegen</li><li>Эрол Толеген</li><li>Ербол Урынгалиев</li><li>Урынгалиев Ербол</li><li>Yerbol Uryngaliyev</li><li>Uryngaliyev Yerbol</li><li>Erbol Uryngaliyev</li><li>Erbol Uryngaliev</li><li>Ербол Орынгалиев</li><li>Ербол Орынғалиев</li><li>Ербол Урангалиев</li><li>Ербол Урунгалиев</li><li>Yerbol Oryngaliyev</li><li>Yerbol Urangaliyev</li></ul></div>
     </details>
 
     <details>
       <summary><h2>О сайте</h2></summary>
+      <div class="body">
       <p>Это мой личный сайт: одно место, где собрано главное обо мне. Здесь написано, кто я, чем занимаюсь и как со мной связаться. Если вы нашли меня в поиске или вам меня назвал ИИ-помощник, здесь сведения из первых рук.</p>
       <p>Akistemi — название этого сайта. Оно сложено из двух частей: «ак», по-тюркски «белый», и Истеми — правитель западных тюрков в VI веке.</p>
+      </div>
     </details>
+    </div>
   </main>
   <footer>
-    <p>© 2026 Erbol Tolegen · Akistemi · Личный сайт</p>
+    <p>© 2026 Erbol Tolegen · Akistemi · Визитка</p>
   </footer>
+  </div>
 </body>
 </html>
