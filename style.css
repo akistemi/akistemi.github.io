@@ -29,7 +29,19 @@ img { display: block; }
 
 /* фото, имя */
 .hero { text-align: center; margin-top: 34px; }
-.hero .photo { width: 89px; height: 89px; margin: 0 auto 21px; border-radius: 50%; object-fit: cover; object-position: 50% 38%; }
+.hero .ava { position: relative; display: block; width: 89px; height: 89px; margin: 0 auto 21px; }
+.hero .photo { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: 50% 38%; }
+/* зелёная лампочка в правом нижнем углу фото: мягко «дышит», 5 секунд на вдох и выдох, как индикатор сна у MacBook */
+.lamp { position: absolute; right: 14.6%; bottom: 14.6%; width: 18px; height: 18px; border-radius: 50%; background: var(--bg); transform: translate(50%, 50%); }
+.lamp::before { content: ""; position: absolute; inset: 3px; border-radius: 50%; background: #34C759; animation: breathe 5s ease-in-out infinite; }
+@keyframes breathe {
+  0%, 100% { opacity: .3; box-shadow: 0 0 0 0 rgba(52,199,89,0); }
+  45% { opacity: 1; box-shadow: 0 0 6px 1px rgba(52,199,89,.55); }
+}
+@media (prefers-reduced-motion: reduce) { .lamp::before { animation: none; } }
+/* вариант (LINK_LAMPS): обычные лампочки у ссылок, не пульсируют */
+.dot { display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; vertical-align: 0.06em; }
+.dot.g { background: #34C759; } .dot.y { background: #FFCC00; } .dot.r { background: #FF3B30; }
 h1 { margin: 0; font-size: 34px; line-height: 1.1; font-weight: 700; letter-spacing: -0.02em; }
 .names { margin: 8px 0 0; color: var(--muted); font-size: 15px; line-height: 1.45; }
 .lead { margin: 14px 0 0; font-size: 16px; text-align: center; }
@@ -88,6 +100,6 @@ footer p { margin: 0; }
 
 @media (min-width: 720px) {
   .wrap { padding-top: 8px; }
-  .hero .photo { width: 110px; height: 110px; }
+  .hero .ava { width: 110px; height: 110px; }
   h1 { font-size: 42px; }
 }
