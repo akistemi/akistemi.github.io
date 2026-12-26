@@ -103,3 +103,12 @@ footer p { margin: 0; }
   .hero .ava { width: 110px; height: 110px; }
   h1 { font-size: 42px; }
 }
+
+/* широкий экран: содержимое лежит карточкой на светлом фоне */
+:root { --page: #f3f6f8; }
+@media (prefers-color-scheme: dark) { :root { --page: #07090b; } }
+@media (min-width: 720px) {
+  body { background: var(--page); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+  .wrap { width: 100%; max-width: 520px; margin: 34px auto; padding: 13px 55px 34px; background: var(--bg);
+    border: 1px solid var(--line); border-radius: 21px; box-shadow: 0 21px 55px rgba(16,20,23,.07); }
+}
